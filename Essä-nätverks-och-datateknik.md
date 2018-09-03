@@ -1,0 +1,1 @@
+En större uppgift där vi gick igenom och förklara diverse begrepp och funktioner som vi arbetat med under höst och vårterminen 16-17.
