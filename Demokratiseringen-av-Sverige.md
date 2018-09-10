@@ -1,0 +1,1 @@
+Uppgift under vt2018 inom kursen Historia. Denna uppgift talar om hur man demokratiserade Sverige genom historien.
