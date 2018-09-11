@@ -1,4 +1,4 @@
-Welcome to the schoolwork wiki!
+**# Welcome to the schoolwork wiki!**
 
 På denna sida kommer jag lägga upp beskrivningar på projekten ni kan se på sidan.
 
