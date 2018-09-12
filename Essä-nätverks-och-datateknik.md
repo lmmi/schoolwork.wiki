@@ -6,3 +6,5 @@ Texten visar förståelse över, och förklarar begrepp som exempelvis:
 * MAC och LLC
 
 men även mycket mer.
+
+Uppgiften om nätverks och datateknik visar begreppsförståelse och att jag kan koppla tekniska begrepp till dess användning.
