@@ -6,3 +6,4 @@ På denna sida kommer jag lägga upp beskrivningar på projekten ni kan se på s
 * Religion
 * Historia
 * Datorteknik
+* Svenska
